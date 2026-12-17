@@ -13,6 +13,7 @@ import android.graphics.drawable.RippleDrawable
 import android.os.Build
 import android.os.Bundle
 import android.text.InputType
+import android.util.Log
 import android.util.Size
 import android.util.TypedValue
 import android.view.Gravity
@@ -94,6 +95,7 @@ class MainActivity : Activity() {
     // ---------- download flow ----------
 
     private fun log(s: String) {
+        Log.i("Installdawn", s)
         if (logLines.length < 6000) logLines.append(s).append('\n')
     }
 

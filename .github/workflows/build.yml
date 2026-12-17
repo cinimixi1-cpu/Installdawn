@@ -53,6 +53,9 @@ jobs:
           profile: pixel_6
           disable-animations: true
           script: bash .github/phone-test.sh
-      - uses: actions/upload-artifact@v4
+      - name: Keep the screenshots on the phone-test branch
         if: always()
-        with: { name: phone-test, path: shots }
+        run: |
+          cd shots && git init -q -b phone-test && git add -A
+          git -c user.name=ci -c user.email=ci@localhost commit -qm "run ${{ github.run_number }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" phone-test
