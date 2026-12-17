@@ -1,0 +1,81 @@
+12-17 12:40:35.083   523  2507 V SplashScreenExceptionList: SplashScreen checking exception for package com.michel.installdawn (target sdk:34) -> false
+12-17 12:40:35.105   833   867 V WindowManagerShell: Transition requested: android.os.BinderProxy@6030d15 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.michel.installdawn/.MainActivity } baseActivity=ComponentInfo{com.michel.installdawn/com.michel.installdawn.MainActivity} topActivity=ComponentInfo{com.michel.installdawn/com.michel.installdawn.MainActivity} origActivity=null realActivity=ComponentInfo{com.michel.installdawn/com.michel.installdawn.MainActivity} numActivities=1 lastActiveTime=46535 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@87282a} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{245161b com.michel.installdawn.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-17 12:40:35.122   523  2507 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.michel.installdawn/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-17 12:40:35.137   523  2131 D CoreBackPreview: Window{6d9956f u0 Splash Screen com.michel.installdawn}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@53d2705, mPriority=0, mIsAnimationCallback=false}
+12-17 12:40:35.297   523   540 V WindowManager: Sent Transition #8 createdAt=12-17 12:40:35.049 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.michel.installdawn/.MainActivity } baseActivity=ComponentInfo{com.michel.installdawn/com.michel.installdawn.MainActivity} topActivity=ComponentInfo{com.michel.installdawn/com.michel.installdawn.MainActivity} origActivity=null realActivity=ComponentInfo{com.michel.installdawn/com.michel.installdawn.MainActivity} numActivities=1 lastActiveTime=46535 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{3010161 Task{f80f869 #8 type=standard A=10192:com.michel.installdawn}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 128 - 0, 0) topActivityInfo=ActivityInfo{7df5486 com.michel.installdawn.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-17 12:40:35.297   523   540 V WindowManager:     info={id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{3010161 Task{f80f869 #8 type=standard A=10192:com.michel.installdawn}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0xec5396b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{b7c0147 Task{b969fe7 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb0b283c sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+12-17 12:40:35.327   523   551 I ActivityManager: Start proc 2888:com.michel.installdawn/u0a192 for next-top-activity {com.michel.installdawn/com.michel.installdawn.MainActivity}
+12-17 12:40:35.705  1112  1160 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{com.michel.installdawn/com.michel.installdawn.MainActivity}
+12-17 12:40:35.754  2888  2888 I hel.installdawn: Using CollectorTypeCC GC.
+12-17 12:40:35.755  2888  2888 W hel.installdawn: Unexpected CPU variant for x86: x86_64.
+12-17 12:40:35.755  2888  2888 W hel.installdawn: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-17 12:40:35.758  2888  2888 E hel.installdawn: Not starting debugger since process cannot load the jdwp agent.
+12-17 12:40:36.033   523   806 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='com.michel.installdawn, mAppProcessToken='null'}
+12-17 12:40:36.216  2888  2888 D nativeloader: Configuring clns-6 for other apk /data/app/~~rGjYu1_dMZPuAgLiivQ2Qw==/com.michel.installdawn-ds3KSDtvrFJccZCx9gaqjw==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~rGjYu1_dMZPuAgLiivQ2Qw==/com.michel.installdawn-ds3KSDtvrFJccZCx9gaqjw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.michel.installdawn
+12-17 12:40:36.461  2888  2888 V GraphicsEnvironment: ANGLE GameManagerService for com.michel.installdawn: false
+12-17 12:40:36.461  2888  2888 V GraphicsEnvironment: com.michel.installdawn is not listed in per-application setting
+12-17 12:40:36.711  2888  2888 W hel.installdawn: Entry not found
+12-17 12:40:37.268  2888  3060 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.michel.installdawn/app_webview/variations_seed_new"
+12-17 12:40:37.268  2888  3060 I cr_VariationsUtils: Failed reading seed file "/data/user/0/com.michel.installdawn/app_webview/variations_seed"
+12-17 12:40:37.573   523   551 I ActivityManager: Start proc 3095:com.google.android.webview:webview_service/u0a134 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-17 12:40:37.793   523   551 I ActivityManager: Start proc 3136:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.michel.installdawn/org.chromium.content.app.SandboxedProcessService0:0}
+12-17 12:40:37.880   834   834 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: com.michel.installdawn, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-17 12:40:37.939  2888  3128 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-17 12:40:38.077  1051  1051 D CarrierSvcBindHelper: onPackageAdded: com.michel.installdawn
+12-17 12:40:38.172  1051  1369 D ImsResolver: maybeAddedImsService, packageName: com.michel.installdawn
+12-17 12:40:38.176  1051  1051 D CarrierSvcBindHelper: onPackageModified: com.michel.installdawn
+12-17 12:40:38.210  1051  1369 D ImsResolver: maybeAddedImsService, packageName: com.michel.installdawn
+12-17 12:40:38.226  2888  3128 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/com.michel.installdawn/cache/WebView/Default/HTTP Cache/Code Cache/wasm: No such file or directory (2)
+12-17 12:40:38.226  2888  3128 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-17 12:40:38.229  2888  3132 E chromium: [ERROR:simple_file_enumerator.cc(21)] opendir /data/user/0/com.michel.installdawn/cache/WebView/Default/HTTP Cache/Code Cache/js: No such file or directory (2)
+12-17 12:40:38.229  2888  3132 E chromium: [ERROR:simple_index_file.cc(614)] Could not reconstruct index from disk
+12-17 12:40:38.427  3136  3136 I cr_WebViewApkApp: Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-17 12:40:38.524   523   551 I ActivityManager: Start proc 3242:com.google.android.webview:webview_apk/u0a134 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-17 12:40:38.704   523  2460 D CoreBackPreview: Window{43f92c9 u0 com.michel.installdawn/com.michel.installdawn.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b688d3d, mPriority=0, mIsAnimationCallback=false}
+12-17 12:40:39.446   523   540 I ActivityTaskManager: Displayed com.michel.installdawn/.MainActivity for user 0: +4s616ms
+12-17 12:40:39.527   523   537 I ImeTracker: com.michel.installdawn:3bc118d0: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-17 12:40:39.528   523   537 I ImeTracker: com.michel.installdawn:3bc118d0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 12:40:39.541   523   599 D CoreBackPreview: Window{6d9956f u0 Splash Screen com.michel.installdawn}: Setting back callback null
+12-17 12:40:39.542   523  2087 W InputManager-JNI: Input channel object '6d9956f Splash Screen com.michel.installdawn (client)' was disposed without first being removed with the input manager!
+12-17 12:40:39.619  1559  1559 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.michel.installdawn fieldId=0 fieldName=null extras=null}, false)
+12-17 12:40:40.481  3242  3380 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-17 12:40:44.075  3301  3311 W id.gms.unstable: Verification of org.chromium.net.ExperimentalUrlRequest$Builder hn.newUrlRequestBuilder(java.lang.String, org.chromium.net.UrlRequest$Callback, java.util.concurrent.Executor) took 106.947ms (56.10 bytecodes/s) (1536B approximate peak alloc)
+12-17 12:40:46.305   523  1857 I ActivityTaskManager: START u0 {act=android.intent.action.SEND typ=text/plain flg=0x10000000 cmp=com.michel.installdawn/.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-17 12:40:46.308  2888  2888 I Installdawn: v1.2 Android 14 sdk_gphone64_x86_64
+12-17 12:40:46.310  2888  2888 I ImeTracker: com.michel.installdawn:7a42e94e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+12-17 12:40:46.311   523  1857 I ImeTracker: com.michel.installdawn:7a42e94e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-17 12:40:46.312  2888  2888 I Installdawn: Post login=false
+12-17 12:40:46.313   833   867 D WindowManagerShell: onActivityRestartAttempt: ComponentInfo{com.michel.installdawn/com.michel.installdawn.MainActivity}
+12-17 12:40:47.157  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Feature xr-spatial-tracking's parameters are ignored.", source:  (0)
+12-17 12:40:47.159  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'attribution-reporting'.", source:  (0)
+12-17 12:40:47.159  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'bluetooth'.", source:  (0)
+12-17 12:40:47.160  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'compute-pressure'.", source:  (0)
+12-17 12:40:47.160  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'hid'.", source:  (0)
+12-17 12:40:47.160  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'interest-cohort'.", source:  (0)
+12-17 12:40:47.161  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'local-fonts'.", source:  (0)
+12-17 12:40:47.162  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'otp-credentials'.", source:  (0)
+12-17 12:40:47.162  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'payment'.", source:  (0)
+12-17 12:40:47.162  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-issuance'.", source:  (0)
+12-17 12:40:47.162  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'serial'.", source:  (0)
+12-17 12:40:47.165  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'shared-storage'.", source:  (0)
+12-17 12:40:47.165  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'shared-storage-select-url'.", source:  (0)
+12-17 12:40:47.165  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'private-state-token-redemption'.", source:  (0)
+12-17 12:40:47.165  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'usb'.", source:  (0)
+12-17 12:40:47.165  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Origin trial controlled feature not enabled: 'unload'.", source:  (0)
+12-17 12:40:47.166  2888  2888 I chromium: [INFO:CONSOLE(0)] "Error with Permissions-Policy header: Unrecognized feature: 'xr-spatial-tracking'.", source:  (0)
+12-17 12:40:47.167  2888  2888 I chromium: [INFO:CONSOLE(0)] "Document-Policy HTTP header: Unrecognized document policy feature name include-js-call-stacks-in-crash-reports.", source: https://www.instagram.com/p/Chunk8-jurw/ (0)
+12-17 12:40:47.542  2888  2888 I Installdawn: item 1: 720x1280 avc1.64001F, 720x1280 avc1.64001F, 720x1280 avc1.64001F, 720x1280 avc1.64001F
+12-17 12:40:47.592  2888  2888 I Installdawn: page error -1
+12-17 12:40:48.870  2888  4028 I Installdawn: saved 720x1280 avc1.64001F 1904KB
+12-17 12:40:49.000  1624  3190 I MediaProvider: Open with lower FS for /storage/emulated/0/Movies/Installdawn/.pending-1798116048-instagram_1797511247_1.mp4. Uid: 10192
+12-17 12:40:49.185  1624  3190 D MediaProvider: Moving /storage/emulated/0/Movies/Installdawn/.pending-1798116048-instagram_1797511247_1.mp4 to /storage/emulated/0/Movies/Installdawn/instagram_1797511247_1.mp4
+12-17 12:40:49.281  1624  1996 E StorageManager: Failed to open /storage/emulated/0/Movies/Installdawn/.pending-1798116048-instagram_1797511247_1.mp4 to set project id.: No such file or directory
+12-17 12:40:49.281  1624  1996 W MediaProvider: Failed to update quota type for /storage/emulated/0/Movies/Installdawn/.pending-1798116048-instagram_1797511247_1.mp4
+12-17 12:40:49.281  1624  1996 W MediaProvider: java.io.IOException: Failed to update quota type for /storage/emulated/0/Movies/Installdawn/.pending-1798116048-instagram_1797511247_1.mp4
+12-17 12:40:51.951  1633  1633 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.michel.installdawn], userId:[0], reason:[package is added.].
+12-17 12:40:51.954  1633  1633 I AiAiEcho: AppFetcherImpl onPackageChanged com.michel.installdawn.
+12-17 12:40:51.962  1633  3020 I AiAiEcho: AppIndexer Package:[com.michel.installdawn] UserProfile:[0] Enabled:[true].
+12-17 12:40:51.962  1633  3020 I AiAiEcho: AppFetcherImplV2 updateApps package:[com.michel.installdawn], userId:[0], reason:[package is updated.].
+12-17 12:40:57.170  1473  2590 I BlockstoreStorage: Clearing Blockstore Data for package com.michel.installdawn [CONTEXT service_id=258 ]
+12-17 12:40:57.185  1427  1541 I FontLog : Package com.michel.installdawn has no metadata [CONTEXT service_id=132 ]
+12-17 12:41:11.909  4365  4900 I cr_CronetUrlRequestContext: destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@6faeb42
